@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Aurora over a frozen lake, drawn in the terminal with 24-bit colour characters.
 
-Same scene as ThreeJS/ASCIIAurora/index.html: three aurora curtains with rays, travelling folds and a bright
+Same scene as ThreeJS/ThreeJSASCIIAurora/index.html: three aurora curtains with rays, travelling folds and a bright
 lower edge, a starry sky with a shooting star every few seconds, a spruce treeline, and a frozen
 lake that mirrors the sky between snow drifts and cracks. Aurora strength drifts on a 32 s loop
 (quiet arcs, breakup surge, active curtains with pink crowns, fade).

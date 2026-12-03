@@ -1,12 +1,12 @@
-# ASCIIAuroraTerminal Repository Instructions
+# PythonASCIIAuroraTerminal Repository Instructions
 
 ## Scope
 
-ASCIIAurora is a single Python script, `aurora.py`, that draws the aurora scene in a terminal with 24-bit ANSI colour. It uses only the Python 3 standard library and has no build step. Do not add third-party packages, a `requirements.txt`, a packaging setup or a curses dependency unless the project owner explicitly asks.
+PythonASCIIAuroraTerminal is a single Python script, `aurora.py`, that draws the aurora scene in a terminal with 24-bit ANSI colour. It uses only the Python 3 standard library and has no build step. Do not add third-party packages, a `requirements.txt`, a packaging setup or a curses dependency unless the project owner explicitly asks.
 
 ## Behavior contracts
 
-- `activity(t)` drives the whole show on a 32 s loop. Strength is exactly 0.42 in the quiet arcs (aurora 42%, kp 2) and the surge peaks at 3.6 s. The formulas and the `GLYPHS` table (10 classes, 8 brightness levels each) match the three.js page in `ThreeJS/ASCIIAurora/index.html`; if one changes, change the other. At the same time `t` both show the same aurora % and kp (the star count depends on the grid size).
+- `activity(t)` drives the whole show on a 32 s loop. Strength is exactly 0.42 in the quiet arcs (aurora 42%, kp 2) and the surge peaks at 3.6 s. The formulas and the `GLYPHS` table (10 classes, 8 brightness levels each) match the three.js page in `ThreeJS/ThreeJSASCIIAurora/index.html`; if one changes, change the other. At the same time `t` both show the same aurora % and kp (the star count depends on the grid size).
 - A terminal cell counts as twice as tall as it is wide (`CELL_ASPECT = 2.0`). Static fields (sky gradient, stars, treeline, ice, snow, cracks) are built once per grid size in `Scene`; `render(t)` only does the per-frame work.
 - `--at T` prints one frame to stdout as plain rows (no cursor positioning), prints the readout line (`aurora N%   kp K   stars S`) to stderr, and exits 0. `--size COLSxROWS` sets the grid for `--at` and `--bench`; a malformed size is a usage error.
 - The full-screen mode needs an interactive POSIX terminal. Without one it exits with `aurora.py needs an interactive terminal (use --at T for a snapshot)` instead of a traceback.

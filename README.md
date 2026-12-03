@@ -1,10 +1,10 @@
-# ASCIIAuroraTerminal
+# PythonASCIIAuroraTerminal
 
 ![License: MIT](https://img.shields.io/badge/license-MIT-green) ![Python 3](https://img.shields.io/badge/python-3-blue) ![Terminal](https://img.shields.io/badge/platform-terminal-black)
 
 > Northern lights drawn as coloured ASCII characters over a starry sky, a dark treeline and a frozen lake that mirrors them, right in your terminal.
 
-ASCIIAurora is a single Python script that turns a terminal into a northern night. Three aurora curtains ripple and fold above a spruce treeline, stars and shooting stars fill the sky, and a frozen lake with snow drifts and cracks reflects it all, every cell a 24-bit coloured character. It is the terminal twin of the ASCIIAurora three.js page and needs nothing beyond the Python standard library.
+PythonASCIIAuroraTerminal is a single Python script that turns a terminal into a northern night. Three aurora curtains ripple and fold above a spruce treeline, stars and shooting stars fill the sky, and a frozen lake with snow drifts and cracks reflects it all, every cell a 24-bit coloured character. It is the terminal twin of the ThreeJSASCIIAurora three.js page and needs nothing beyond the Python standard library.
 
 ## Overview
 
@@ -24,8 +24,8 @@ The scene is worked out once per terminal cell, and each cell is printed as a ch
 ## Usage
 
 ```sh
-git clone https://github.com/SUDARSHANCHAUDHARI/ASCIIAuroraTerminal.git
-cd ASCIIAuroraTerminal
+git clone https://github.com/SUDARSHANCHAUDHARI/PythonASCIIAuroraTerminal.git
+cd PythonASCIIAuroraTerminal
 ```
 
 ```sh
