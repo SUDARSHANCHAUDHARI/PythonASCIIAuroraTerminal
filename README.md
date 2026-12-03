@@ -6,6 +6,13 @@
 
 PythonASCIIAuroraTerminal is a single Python script that turns a terminal into a northern night. Three aurora curtains ripple and fold above a spruce treeline, stars and shooting stars fill the sky, and a frozen lake with snow drifts and cracks reflects it all, every cell a 24-bit coloured character. It is the terminal twin of the ThreeJSASCIIAurora three.js page and needs nothing beyond the Python standard library.
 
+## Screenshots
+
+![PythonASCIIAuroraTerminal screenshot 1](screenshots/screenshot-1.jpg)
+![PythonASCIIAuroraTerminal screenshot 2](screenshots/screenshot-2.jpg)
+![PythonASCIIAuroraTerminal screenshot 3](screenshots/screenshot-3.jpg)
+![PythonASCIIAuroraTerminal screenshot 4](screenshots/screenshot-4.jpg)
+
 ## Overview
 
 The scene is worked out once per terminal cell, and each cell is printed as a character picked by what it shows and how bright it is: thin rays for aurora, `M` and `H` for the bright lower edge, `^` and `A` for trees, `~` and `=` for snow. Each character sits on a dim background of its own colour, which gives the soft glow. The aurora's strength drifts over a 32-second loop, from quiet arcs through a breakup surge to active curtains with pink crowns, then fades. A readout bottom-left shows the aurora strength, a kp index and how many stars are visible; the clock and frame rate sit top-right.
