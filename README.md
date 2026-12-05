@@ -1,5 +1,7 @@
 # PythonASCIIAuroraTerminal
 
+**Web version:** https://aurora.sudarshantechlabs.com
+
 ![License: MIT](https://img.shields.io/badge/license-MIT-green) ![Python 3](https://img.shields.io/badge/python-3-blue) ![Terminal](https://img.shields.io/badge/platform-terminal-black)
 
 > Northern lights drawn as coloured ASCII characters over a starry sky, a dark treeline and a frozen lake that mirrors them, right in your terminal.
