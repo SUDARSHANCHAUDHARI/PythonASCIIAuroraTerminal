@@ -502,6 +502,8 @@ def run():
     saved = termios.tcgetattr(fd)
     resized = [True]
     signal.signal(signal.SIGWINCH, lambda *_: resized.__setitem__(0, True))
+    for sig in (signal.SIGTERM, signal.SIGHUP):
+        signal.signal(sig, lambda n, _: sys.exit(128 + n))
     out = sys.stdout
     t, paused, scene = 0.0, False, None
     fps, fps_n, fps_t0 = 0.0, 0, time.perf_counter()
